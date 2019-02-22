@@ -4,7 +4,7 @@
 
 官方发布页：[https://fulidhdz.com](https://fulidhdz.com)
 
-最新地址：[fulidh.cool](http://fulidh.cool)
+最新地址：[fulidh.bid](http://fulidh.bid)
 
 永久地址：[fulidh.com](http://fulidh.com) (谨记此永久域名，其他域名将不再跳转)
 
