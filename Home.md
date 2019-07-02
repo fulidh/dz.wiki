@@ -2,7 +2,7 @@
 
 **请按Ctrl+D收藏此页面，随时获得最新地址.**
 
-(已启用https访问，原http即将失效) 
+(已全面启用https访问，原http即将失效) 
 
 官方发布页：[https://fulidhdz.com](https://fulidhdz.com)
 
