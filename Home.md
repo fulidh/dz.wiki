@@ -6,7 +6,7 @@
 
 最新地址：
 
-[https://fulidh.men](https://ifulidh.men) 
+[https://fulidh.men](https://ifulidh.men) (已启用https访问，原http即将失效) 
 
 [https://ifulidh.fun](https://ifulidh.fun) (已启用https访问，原http即将失效)
 
