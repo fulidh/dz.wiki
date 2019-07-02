@@ -4,7 +4,9 @@
 
 官方发布页：[https://fulidhdz.com](https://fulidhdz.com)
 
-最新地址：[https://ifulidh.fun](https://ifulidh.fun) (已启用https访问，原http即将失效)
+最新地址：
+[https://fulidh.men](https://ifulidh.men) 
+[https://ifulidh.fun](https://ifulidh.fun) (已启用https访问，原http即将失效)
 
 永久地址：[https://fulidh.com](https://fulidh.com) (已启用https访问，原http即将失效)
 
