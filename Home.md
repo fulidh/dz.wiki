@@ -7,6 +7,7 @@
 官方发布页：[https://fulidhdz.com](https://fulidhdz.com)
 
 最新地址：
+[https://fulidh.in](https://ifulidh.in)
 
 [https://fulidh.men](https://ifulidh.men)
 
