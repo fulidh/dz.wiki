@@ -12,8 +12,6 @@
 
 [https://fulidh.men](https://ifulidh.men)
 
-[https://ifulidh.fun](https://ifulidh.fun)
-
 永久地址：[https://fulidh.com](https://fulidh.com)
 
 Email：yequfulidh@gmail.com (可发送任意内容获得最新访问地址)
