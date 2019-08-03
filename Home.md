@@ -12,7 +12,7 @@
 
 [https://fulidh.men](https://ifulidh.men)
 
-永久地址：[https://fulidh.com](https://fulidh.com)(需FQ访问)
+永久地址：[https://fulidh.com](https://fulidh.com) (大陆用户需FQ)
 
 Email：yequfulidh@gmail.com (可发送任意内容获得最新访问地址)
 
